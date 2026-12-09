@@ -1,4 +1,4 @@
-# ClearHire-JobPortal
+# ClearHire-Job Portal
 
 ## Live Demo:- https://linkific-internship-tracker-fronten.vercel.app/
 
